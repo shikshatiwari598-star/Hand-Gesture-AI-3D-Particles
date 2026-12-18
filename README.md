@@ -62,6 +62,15 @@ python hand_tracking.py
 - Experiment with interactive 3D graphics.
 - Combine Python, AI, and visualization.
 
+
+## 🎥 Project Demo
+
+Watch my Hand Gesture AI – 3D Particle System in action:
+
+[▶ Watch Project Demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533604624600264704/)
+
+
+
 ## 👩‍💻 Author
 
 **Shiksha Tiwari**
